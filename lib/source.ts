@@ -78,6 +78,14 @@ const reactLearn = defineDocs({
   },
   meta: { schema: metaSchema },
 });
+const englishLearn = defineDocs({
+  dir: "content/english-learn",
+  docs: {
+    schema: pageSchema,
+    postprocess: { includeProcessedMarkdown: true },
+  },
+  meta: { schema: metaSchema },
+});
 
 // Shared loader configuration
 function createSource(
@@ -108,6 +116,10 @@ export const sources = {
   ),
   "docker-learn": createSource(dockerLearn.toFumadocsSource(), "/docker-learn"),
   "react-learn": createSource(reactLearn.toFumadocsSource(), "/react-learn"),
+  "english-learn": createSource(
+    englishLearn.toFumadocsSource(),
+    "/english-learn",
+  ),
 };
 
 export function getSource(id: string) {

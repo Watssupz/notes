@@ -7,6 +7,7 @@ import {
   Database,
   InfinityIcon,
   KeyRound,
+  Languages,
   MessageCircleQuestion,
   MessageSquareText,
   type LucideIcon,
@@ -92,5 +93,12 @@ export const sections: Section[] = [
     meta: "Live • Core",
     group: "infra",
     icon: Container,
+  },
+  {
+    id: "english-learn",
+    title: "English Grammar",
+    meta: "Ngữ pháp • Các thì • Cấu trúc câu",
+    group: "web",
+    icon: Languages,
   },
 ];

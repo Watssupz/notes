@@ -15,6 +15,15 @@ import { Step, Steps } from "fumadocs-ui/components/steps";
 import { Tab, Tabs } from "fumadocs-ui/components/tabs";
 import { Accordion, Accordions } from "fumadocs-ui/components/accordion";
 import { TypeTable } from "fumadocs-ui/components/type-table";
+import {
+  TheoryHero,
+  FunctionGrid,
+  StructureSplit,
+  ExplainedExamples,
+  SubjectReference,
+  MistakeCorrection,
+  KeyTakeaways,
+} from "@/components/grammar-sheet";
 
 export function getMDXComponents(components?: MDXComponents) {
   return {
@@ -38,6 +47,13 @@ export function getMDXComponents(components?: MDXComponents) {
     Accordion,
     Accordions,
     TypeTable,
+    TheoryHero,
+    FunctionGrid,
+    StructureSplit,
+    ExplainedExamples,
+    SubjectReference,
+    MistakeCorrection,
+    KeyTakeaways,
     ...components,
   } satisfies MDXComponents;
 }

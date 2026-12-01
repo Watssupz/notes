@@ -1,0 +1,461 @@
+import React from "react";
+
+export type TheoryHeroProps = {
+  level?: string;
+  summary: string;
+  formula: string;
+  subFormula?: string;
+  centerExample: string;
+  centerNote?: string;
+  highlights?: string[];
+};
+
+export function TheoryHero({
+  level,
+  summary,
+  formula,
+  subFormula,
+  centerExample,
+  centerNote = "Mốc nhanh để nhận ra cấu trúc",
+  highlights = [],
+}: TheoryHeroProps) {
+  return (
+    <div className="not-prose my-6 space-y-4">
+      {/* Hàng trên: Tóm tắt nhanh (trái) + Công thức chính (phải) */}
+      <div className="grid grid-cols-1 gap-4 lg:grid-cols-12">
+        <div className="flex flex-col justify-between rounded-2xl border border-[#ece7da] bg-[#fcfaf4] p-5 dark:border-fd-border dark:bg-fd-card lg:col-span-7">
+          <div>
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-xs font-semibold uppercase tracking-wider text-[#52605f] dark:text-fd-muted-foreground">
+                Tóm tắt nhanh
+              </span>
+              {level ? (
+                <span className="inline-flex h-7 min-w-7 items-center justify-center rounded-lg bg-[#084445] px-2.5 text-xs font-semibold text-white dark:bg-teal-700">
+                  {level}
+                </span>
+              ) : null}
+            </div>
+            <p className="mt-2.5 text-sm leading-relaxed text-[#182222] text-pretty dark:text-fd-foreground">
+              {summary}
+            </p>
+          </div>
+        </div>
+
+        <div className="flex flex-col justify-center rounded-2xl bg-[#084445] p-5 text-white dark:bg-[#0b4f51] lg:col-span-5">
+          <span className="text-xs font-semibold uppercase tracking-wider text-[#cde6e5]">
+            Công thức chính
+          </span>
+          <div className="mt-2 text-xl font-bold tracking-tight text-balance">
+            {formula}
+          </div>
+          {subFormula ? (
+            <div className="mt-1.5 text-xs leading-relaxed text-[#cde6e5]">
+              {subFormula}
+            </div>
+          ) : null}
+        </div>
+      </div>
+
+      {/* Hàng giữa: Ví dụ trung tâm */}
+      <div className="flex flex-col gap-2 rounded-r-xl border-l-[3px] border-[#d99b38] bg-[#faefd9] px-4 py-4 dark:border-amber-400 dark:bg-amber-500/10 sm:flex-row sm:items-center sm:gap-5 sm:px-5">
+        <div className="shrink-0 sm:border-r sm:border-[#ddd2ba] sm:pr-5 dark:sm:border-amber-400/25">
+          <div className="text-xs font-semibold uppercase tracking-wide text-[#52605f] dark:text-amber-200/90">
+            Ví dụ trung tâm
+          </div>
+          <div className="mt-0.5 text-xs text-[#647271] dark:text-fd-muted-foreground">
+            {centerNote}
+          </div>
+        </div>
+        <div className="text-lg font-bold text-[#084445] sm:text-xl dark:text-amber-100">
+          {centerExample}
+        </div>
+      </div>
+
+      {/* Hàng dưới: 3 dải tóm tắt nhanh */}
+      {highlights.length > 0 ? (
+        <div
+          className={`grid grid-cols-1 gap-3 ${
+            highlights.length === 2
+              ? "sm:grid-cols-2"
+              : highlights.length >= 3
+                ? "lg:grid-cols-3"
+                : ""
+          }`}
+        >
+          {highlights.map((item, idx) => (
+            <div
+              key={idx}
+              className="border-t-2 border-[#7fc4be] pt-2.5 text-sm font-medium text-[#182222] dark:border-teal-500/60 dark:text-fd-foreground"
+            >
+              {item}
+            </div>
+          ))}
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
+export type FunctionItem = {
+  title: string;
+  description: string;
+  examples: string[];
+};
+
+export function FunctionGrid({
+  subtitle,
+  items,
+  remember,
+}: {
+  subtitle?: string;
+  items: FunctionItem[];
+  remember?: string;
+}) {
+  return (
+    <div className="not-prose my-5 space-y-4">
+      {subtitle ? (
+        <p className="text-sm text-[#52605f] text-pretty dark:text-fd-muted-foreground">
+          {subtitle}
+        </p>
+      ) : null}
+
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+        {items.map((fn, idx) => (
+          <article
+            key={idx}
+            className="flex flex-col justify-between rounded-xl border border-[#ece7da] bg-white p-4 sm:p-5 dark:border-fd-border dark:bg-fd-card"
+          >
+            <div>
+              <h3 className="text-base font-semibold text-[#0b4f51] text-balance dark:text-teal-300">
+                {fn.title}
+              </h3>
+              <p className="mt-1.5 text-sm leading-relaxed text-[#52605f] text-pretty dark:text-fd-muted-foreground">
+                {fn.description}
+              </p>
+            </div>
+            <div className="mt-3.5 grid gap-1 rounded-r-lg border-l-[3px] border-[#d99b38] bg-[#faefd9] px-3.5 py-2.5 text-sm font-semibold text-[#182222] dark:border-amber-400 dark:bg-amber-500/10 dark:text-fd-foreground">
+              {fn.examples.map((ex, i) => (
+                <div key={i}>{ex}</div>
+              ))}
+            </div>
+          </article>
+        ))}
+      </div>
+
+      {remember ? (
+        <div className="flex flex-col gap-1.5 rounded-xl bg-[#084445] px-4 py-3.5 text-sm text-white sm:flex-row sm:items-center sm:gap-4 sm:px-5 dark:bg-[#0b4f51]">
+          <span className="shrink-0 text-xs font-semibold uppercase tracking-wider text-[#cde6e5]">
+            Ghi nhớ
+          </span>
+          <span
+            className="hidden h-4 w-px bg-white/25 sm:block"
+            aria-hidden="true"
+          />
+          <span className="leading-relaxed text-pretty">{remember}</span>
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
+export type StructureFormItem = {
+  label: string;
+  lines: string[];
+  example: string;
+};
+
+export type StructureStepItem = {
+  title: string;
+  description: string;
+  example: string;
+};
+
+export function StructureSplit({
+  formula,
+  formsTitle = "Các dạng thường gặp",
+  stepsTitle = "Cách phân tích",
+  forms,
+  steps,
+}: {
+  formula?: string;
+  formsTitle?: string;
+  stepsTitle?: string;
+  forms: StructureFormItem[];
+  steps: StructureStepItem[];
+}) {
+  return (
+    <div className="not-prose my-5 space-y-5">
+      {formula ? (
+        <div className="rounded-2xl bg-[#084445] px-5 py-4 text-white sm:px-6 dark:bg-[#0b4f51]">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#cde6e5]">
+            Công thức chính
+          </div>
+          <div className="mt-1 text-xl font-bold tracking-tight">{formula}</div>
+        </div>
+      ) : null}
+
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
+        {/* Cột trái: Các dạng thường gặp */}
+        <div>
+          <div className="border-l-2 border-[#7fc4be] pl-3 dark:border-teal-400">
+            <div className="text-xs font-semibold uppercase tracking-wide text-[#52605f] dark:text-fd-muted-foreground">
+              Các dạng
+            </div>
+            <h3 className="text-base font-semibold text-[#182222] dark:text-fd-foreground">
+              {formsTitle}
+            </h3>
+          </div>
+
+          <div className="mt-3 grid gap-3">
+            {forms.map((form, idx) => (
+              <div
+                key={idx}
+                className="rounded-xl border border-[#ece7da] bg-white p-4 sm:p-5 dark:border-fd-border dark:bg-fd-card"
+              >
+                <div className="text-xs font-semibold uppercase tracking-wide text-[#52605f] dark:text-fd-muted-foreground">
+                  {form.label}
+                </div>
+                <div className="mt-1.5 grid gap-1 text-sm font-semibold text-[#182222] dark:text-fd-foreground">
+                  {form.lines.map((line, i) => (
+                    <div key={i}>{line}</div>
+                  ))}
+                </div>
+                <div className="mt-3 rounded-r-lg border-l-[3px] border-[#d99b38] bg-[#faefd9] px-3.5 py-2 text-sm font-semibold text-[#182222] dark:border-amber-400 dark:bg-amber-500/10 dark:text-fd-foreground">
+                  {form.example}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Cột phải: Các bước phân tích 01 - 02 - 03 */}
+        <div>
+          <div className="border-l-2 border-[#7fc4be] pl-3 dark:border-teal-400">
+            <div className="text-xs font-semibold uppercase tracking-wide text-[#52605f] dark:text-fd-muted-foreground">
+              Các bước
+            </div>
+            <h3 className="text-base font-semibold text-[#182222] dark:text-fd-foreground">
+              {stepsTitle}
+            </h3>
+          </div>
+
+          <div className="mt-3 grid gap-3 border-l border-[#ddd6c5] pl-4 dark:border-fd-border">
+            {steps.map((step, idx) => {
+              const stepNum = String(idx + 1).padStart(2, "0");
+              return (
+                <div
+                  key={idx}
+                  className="rounded-xl border border-[#ece7da] bg-white p-4 sm:p-5 dark:border-fd-border dark:bg-fd-card"
+                >
+                  <div className="text-xs font-semibold text-[#0b4f51] dark:text-teal-300">
+                    Bước {stepNum}
+                  </div>
+                  <h4 className="mt-1 text-base font-semibold text-[#182222] text-balance dark:text-fd-foreground">
+                    {step.title}
+                  </h4>
+                  <p className="mt-1 text-sm leading-relaxed text-[#52605f] text-pretty dark:text-fd-muted-foreground">
+                    {step.description}
+                  </p>
+                  <div className="mt-3 rounded-r-lg border-l-[3px] border-[#d99b38] bg-[#faefd9] px-3.5 py-2 text-sm font-semibold text-[#182222] dark:border-amber-400 dark:bg-amber-500/10 dark:text-fd-foreground">
+                    {step.example}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export type ExplainedExampleItem = {
+  tag: string;
+  sentence: string;
+  translation: string;
+  explanation: string;
+};
+
+export function ExplainedExamples({
+  bannerText = "Đọc các ví dụ tiêu biểu kèm dịch nghĩa và giải thích ngắn gọn.",
+  items,
+}: {
+  bannerText?: string;
+  items: ExplainedExampleItem[];
+}) {
+  return (
+    <div className="not-prose my-5 space-y-4">
+      <div className="flex items-center justify-between rounded-xl bg-[#e6f2f1] px-4 py-2.5 dark:bg-teal-500/10">
+        <span className="text-sm font-medium text-[#182222] dark:text-fd-foreground">
+          {bannerText}
+        </span>
+      </div>
+
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+        {items.map((item, idx) => (
+          <article
+            key={idx}
+            className="flex flex-col rounded-xl border border-[#ece7da] bg-white p-4 sm:p-5 dark:border-fd-border dark:bg-fd-card"
+          >
+            <span className="text-xs font-semibold uppercase tracking-wide text-[#52605f] dark:text-fd-muted-foreground">
+              {item.tag}
+            </span>
+            <div className="mt-2.5 rounded-r-lg border-l-[3px] border-[#d99b38] bg-[#faefd9] px-3.5 py-2.5 dark:border-amber-400 dark:bg-amber-500/10">
+              <p className="text-sm font-semibold text-[#182222] dark:text-fd-foreground">
+                {item.sentence}
+              </p>
+            </div>
+            <p className="mt-2.5 text-sm font-medium text-[#182222] dark:text-fd-foreground">
+              {item.translation}
+            </p>
+            <p className="mt-2 border-l-2 border-[#7fc4be] pl-3 text-sm leading-relaxed text-[#52605f] text-pretty dark:border-teal-400/70 dark:text-fd-muted-foreground">
+              {item.explanation}
+            </p>
+          </article>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export type SubjectRefItem = {
+  subject: string;
+  note: string;
+  example: string;
+};
+
+export function SubjectReference({
+  label = "Bảng tra",
+  title = "Chia động từ theo nhóm chủ ngữ",
+  items,
+}: {
+  label?: string;
+  title?: string;
+  items: SubjectRefItem[];
+}) {
+  return (
+    <div className="not-prose my-5 space-y-3">
+      <div className="border-l-2 border-[#7fc4be] pl-3 dark:border-teal-400">
+        <div className="text-xs font-semibold uppercase tracking-wide text-[#52605f] dark:text-fd-muted-foreground">
+          {label}
+        </div>
+        <h3 className="text-base font-semibold text-[#182222] dark:text-fd-foreground">
+          {title}
+        </h3>
+      </div>
+
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+        {items.map((item, idx) => (
+          <div
+            key={idx}
+            className="flex flex-col justify-between rounded-xl border border-[#ece7da] bg-white p-4 sm:p-5 dark:border-fd-border dark:bg-fd-card"
+          >
+            <div>
+              <div className="text-base font-semibold text-[#182222] dark:text-fd-foreground">
+                {item.subject}
+              </div>
+              <p className="mt-1 text-sm leading-relaxed text-[#52605f] text-pretty dark:text-fd-muted-foreground">
+                {item.note}
+              </p>
+            </div>
+            <div className="mt-3 rounded-r-lg border-l-[3px] border-[#d99b38] bg-[#faefd9] px-3.5 py-2 text-sm font-semibold text-[#182222] dark:border-amber-400 dark:bg-amber-500/10 dark:text-fd-foreground">
+              {item.example}
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export type MistakeItem = {
+  wrong: string;
+  right: string;
+  reason: string;
+};
+
+export function MistakeCorrection({
+  label = "Tự sửa",
+  title = "Lỗi thường gặp",
+  items,
+}: {
+  label?: string;
+  title?: string;
+  items: MistakeItem[];
+}) {
+  return (
+    <div className="not-prose my-6 space-y-3">
+      <div className="border-l-2 border-[#7fc4be] pl-3 dark:border-teal-400">
+        <div className="text-xs font-semibold uppercase tracking-wide text-[#52605f] dark:text-fd-muted-foreground">
+          {label}
+        </div>
+        <h3 className="text-base font-semibold text-[#182222] dark:text-fd-foreground">
+          {title}
+        </h3>
+      </div>
+
+      <div className="grid gap-3">
+        {items.map((m, idx) => (
+          <div
+            key={idx}
+            className="grid grid-cols-1 items-center gap-3 rounded-xl border border-[#ece7da] bg-white p-4 lg:grid-cols-12 dark:border-fd-border dark:bg-fd-card"
+          >
+            <div className="rounded-lg bg-[#fdecef] p-3 lg:col-span-4 dark:bg-rose-500/10">
+              <div className="text-xs font-semibold uppercase tracking-wide text-[#9f1239] dark:text-rose-400">
+                Câu sai
+              </div>
+              <div className="mt-1 text-sm font-semibold text-[#182222] dark:text-fd-foreground">
+                {m.wrong}
+              </div>
+            </div>
+
+            <div className="rounded-lg bg-[#e6f4f1] p-3 lg:col-span-4 dark:bg-emerald-500/10">
+              <div className="text-xs font-semibold uppercase tracking-wide text-[#065f46] dark:text-emerald-400">
+                Câu đúng
+              </div>
+              <div className="mt-1 text-sm font-semibold text-[#084445] dark:text-emerald-200">
+                {m.right}
+              </div>
+            </div>
+
+            <p className="text-sm leading-relaxed text-[#52605f] text-pretty lg:col-span-4 dark:text-fd-muted-foreground">
+              {m.reason}
+            </p>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export function KeyTakeaways({
+  title = "Tự kiểm tra nhanh lý thuyết",
+  subtitle = "Nắm chắc các nguyên tắc cốt lõi dưới đây để nhận diện đúng cấu trúc câu.",
+  items,
+}: {
+  title?: string;
+  subtitle?: string;
+  items: string[];
+}) {
+  return (
+    <div className="not-prose my-6 grid grid-cols-1 gap-4 rounded-2xl bg-[#084445] p-5 text-white sm:p-6 lg:grid-cols-12 dark:bg-[#0b4f51]">
+      <div className="lg:col-span-4">
+        <div className="text-base font-semibold text-balance">{title}</div>
+        {subtitle ? (
+          <p className="mt-1.5 text-sm leading-relaxed text-[#cde6e5] text-pretty">
+            {subtitle}
+          </p>
+        ) : null}
+      </div>
+
+      <ul className="grid gap-2.5 border-t border-white/15 pt-3.5 text-sm leading-relaxed lg:col-span-8 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-6">
+        {items.map((item, idx) => (
+          <li key={idx} className="flex items-start gap-2.5 text-pretty">
+            <span className="mt-2 size-1.5 shrink-0 rounded-full bg-[#7fc4be]" />
+            <span>{item}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
