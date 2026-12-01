@@ -1,200 +1,385 @@
 ---
 title: "Near Future — Thì Tương lai gần (Be going to)"
-description: "Công thức am/is/are + going to + V, dự định có kế hoạch từ trước, dự đoán có dấu hiệu ở hiện tại và cách phân biệt với will."
+description: "Công thức am/is/are + going to + V1, sơ đồ đối chiếu với will và bằng chứng hiện tại, hội thoại tách lượt và so sánh Present Continuous."
 ---
 
 <TheoryHero
   level="A1"
-  summary="Near Future (Tương lai gần với cấu trúc be going to + V) diễn tả hành động chắc chắn sẽ xảy ra trong tương lai gần do đã được lên kế hoạch, dự định từ trước lúc nói, hoặc là một dự đoán tương lai dựa trên dấu hiệu, bằng chứng rõ ràng đang nhìn thấy ở hiện tại."
-  formula="S + am / is / are + going to + V + O"
-  subFormula="I + am · He/She/It + is · You/We/They + are"
-  centerExample="Look at those clouds! It's going to rain."
+  summary="Cấu trúc [[aux:be going to]] + [[verb:V1]] diễn tả [[rule:ý định đã có trước lúc nói]] hoặc [[rule:dự đoán có bằng chứng hiện tại]] — không giới hạn độ gần về thời gian và không đồng nghĩa chắc chắn 100%."
+  formula="S + [[aux:am / is / are]] + [[aux:going to]] + [[verb:V1]] (+ O/C)"
+  subFormula="I [[aux:am]] · He/She/It [[aux:is]] · You/We/They [[aux:are]] — cấu trúc tương lai bổ sung, không thay thế Future Perfect Continuous"
+  centerExample="[[sig:Look at those clouds!]] It[[aux:'s going to]] [[verb:rain]]."
   highlights={[
-    "Hành động tương lai đã lên kế hoạch, dự định từ trước",
-    "Dự đoán chắc chắn có dấu hiệu / nguyên nhân ở hiện tại",
-    "Phân biệt rõ với quyết định tức thời tại lúc nói (will + V)"
+    "[[rule:Ý định / kế hoạch]] đã hình thành trước lúc nói (dùng được cả với [[sig:next year]])",
+    "[[rule:Dự đoán có bằng chứng]] trực quan hoặc nguyên nhân hiện tại",
+    "Không mặc định chắc chắn 100% — kế hoạch hoặc dự đoán vẫn có thể thay đổi",
+    "Phân biệt với quyết định tức thời ([[aux:will]]) và lịch hẹn đã chốt ([[rule:Present Continuous]])",
   ]}
 />
+
+## Hình dung bản chất: Thời điểm hình thành quyết định (`will` vs `be going to`)
+
+- Tình huống 1 (vừa mới biết hết sữa): **I'll get** some. *(Để tôi đi mua ngay.)*
+- Tình huống 2 (đã định sẵn từ trước): **I'm going to buy** milk. *(Tôi định đi mua sữa.)*
+
+<svg
+  viewBox="0 0 420 198"
+  width="100%"
+  role="img"
+  aria-label="So sánh vị trí quyết định giữa Will (ngay lúc nói) và Be going to (ý định đã có từ trước thời điểm nói)"
+  xmlns="http://www.w3.org/2000/svg"
+  style={{
+    display: "block",
+    width: "100%",
+    maxWidth: "560px",
+    height: "auto",
+    margin: "1rem auto",
+  }}
+>
+  <path
+    d="M20 74 H400 M392 69 L400 74 L392 79"
+    fill="none"
+    stroke="currentColor"
+    strokeOpacity={0.4}
+    strokeWidth={1.5}
+    strokeLinecap="round"
+    strokeLinejoin="round"
+  />
+  <path
+    d="M20 148 H400 M392 143 L400 148 L392 153"
+    fill="none"
+    stroke="currentColor"
+    strokeOpacity={0.4}
+    strokeWidth={1.5}
+    strokeLinecap="round"
+    strokeLinejoin="round"
+  />
+  <path
+    d="M210 34 V170"
+    fill="none"
+    stroke="#d97706"
+    strokeDasharray="4 4"
+    strokeOpacity={0.8}
+    strokeWidth={1.5}
+  />
+  <circle cx={210} cy={74} r={6.5} fill="#3b82f6" />
+  <path d="M220 74 H316 M310 69 L316 74 L310 79" fill="none" stroke="#3b82f6" strokeDasharray="5 3" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round" />
+  <circle cx={330} cy={74} r={7} fill="#3b82f6" fillOpacity={0.14} stroke="#3b82f6" strokeWidth={2} />
+  <text x={20} y={24} fontSize={11.5} fontWeight="700" fill="#3b82f6">{"1. Will — Quyết định nảy ra ngay lúc nói"}</text>
+  <text x={156} y={58} textAnchor="middle" fontSize={11} fill="currentColor" fillOpacity={0.8}>{"Mới biết hết sữa"}</text>
+  <text x={330} y={58} textAnchor="middle" fontSize={12} fontWeight="700" fill="#3b82f6">{"I'll get some"}</text>
+  <circle cx={116} cy={148} r={6.5} fill="#8b5cf6" />
+  <path d="M124 148 H210" fill="none" stroke="#8b5cf6" strokeWidth={2.2} />
+  <path d="M210 148 H316 M310 143 L316 148 L310 153" fill="none" stroke="#8b5cf6" strokeDasharray="5 3" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round" />
+  <circle cx={210} cy={148} r={4.5} fill="#d97706" />
+  <circle cx={330} cy={148} r={7} fill="#8b5cf6" fillOpacity={0.14} stroke="#8b5cf6" strokeWidth={2} />
+  <text x={20} y={110} fontSize={11.5} fontWeight="700" fill="#8b5cf6">{"2. Be going to — Ý định có sẵn từ trước lúc nói"}</text>
+  <text x={116} y={132} textAnchor="middle" fontSize={11} fontWeight="600" fill="#8b5cf6">{"Đã định từ trước"}</text>
+  <text x={330} y={132} textAnchor="middle" fontSize={11.5} fontWeight="700" fill="#8b5cf6">{"I'm going to buy"}</text>
+  <text x={210} y={184} textAnchor="middle" fontSize={12} fontWeight="700" fill="#d97706">{"Hiện tại (Lúc nói)"}</text>
+  <text x={20} y={192} fontSize={11} fill="currentColor" fillOpacity={0.65}>{"Quá khứ"}</text>
+  <text x={400} y={192} textAnchor="end" fontSize={11} fill="currentColor" fillOpacity={0.65}>{"Tương lai"}</text>
+</svg>
+
+- **Chấm xanh dương ngay nét đứt cam (dòng 1):** quyết định chỉ mới nảy ra tại lúc nói (`will`).
+- **Chấm tím nằm trước mốc Hiện tại (dòng 2):** ý định đã được quyết định sẵn trước cuộc trò chuyện (`be going to`).
+- **Mũi tên nét đứt & vòng tròn rỗng ở tương lai:** hành động dự kiến chưa xảy ra — vẫn có thể thay đổi, không mặc định chắc chắn 100%.
+
+**Ghi nhớ:** Điểm phân biệt cốt lõi nằm ở thời điểm ra quyết định: ngay lúc nói dùng `will`, đã định sẵn trước đó dùng `be going to`.
 
 ## Chức năng và ví dụ
 
 <FunctionGrid
-  subtitle="Hai trụ cột sử dụng chính của cấu trúc be going to và điểm khác biệt so với will."
+  subtitle="Hai chức năng cốt lõi của be going to và điểm đối chiếu với các cấu trúc tương lai khác."
   items={[
     {
-      title: "Kế hoạch, dự định đã chuẩn bị từ trước",
-      description: "Người nói đã suy tính và quyết định thực hiện việc này từ trước thời điểm cuộc trò chuyện diễn ra.",
+      title: "Ý định, kế hoạch đã hình thành từ trước",
+      description:
+        "Người nói đã quyết định làm việc này trước cuộc trò chuyện — áp dụng cho cả tương lai gần lẫn xa.",
       examples: [
-        "He is going to get married next month.",
-        "We are going to buy a new house next year."
-      ]
+        "He [[aux:is going to]] [[verb:get]] married [[sig:next month]].",
+        "We [[aux:are going to]] [[verb:buy]] a new house [[sig:next year]].",
+      ],
     },
     {
-      title: "Dự đoán dựa trên dấu hiệu, bằng chứng hiện tại",
-      description: "Nhìn thấy nguyên nhân hoặc triệu chứng cụ thể ngay trước mắt (mây đen, kẹt xe, đình công tàu hỏa...) dẫn tới hệ quả tất yếu.",
+      title: "Dự đoán dựa trên bằng chứng hiện tại",
+      description:
+        "Thấy dấu hiệu hoặc nguyên nhân hiện hữu ngay trước mắt (mây đen, đình công, đường trơn...) dẫn tới kết quả dễ thấy.",
       examples: [
-        "Look at those clouds! It's going to rain.",
-        "Because of the train strike, the meeting is not going to take place at 9 o'clock."
-      ]
+        "[[sig:Look at those clouds!]] It[[aux:'s going to]] [[verb:rain]].",
+        "[[sig:Because of the train strike]], the meeting [[aux:isn't going to]] [[verb:take]] place at 9 o'clock.",
+      ],
     },
     {
-      title: "Đối chiếu với Tương lai đơn (will + V)",
-      description: "Cùng nói về tương lai nhưng will là quyết định nảy ra ngay lúc nói hoặc dự đoán cảm tính (I think, maybe), còn be going to có kế hoạch hoặc căn cứ thực tế.",
+      title: "Phân biệt với quyết định tức thời (will)",
+      description:
+        "Khi thông tin mới vừa xuất hiện khiến người nói quyết định ngay tại lúc nói, dùng [[aux:will]] thay vì [[aux:be going to]].",
       examples: [
-        "A: There's no milk left. — B: Really? I'll get some. (mới biết → will)",
-        "A: Why do you have your coat on? — B: I'm going to buy milk. (đã định sẵn)"
-      ]
+        "I[[aux:'ll]] [[verb:buy]] some milk now. (mới phát hiện hết sữa)",
+        "I[[aux:'m going to]] [[verb:buy]] some milk. (đã định đi mua từ trước)",
+      ],
     },
     {
-      title: "Đối chiếu với Hiện tại tiếp diễn mang nghĩa tương lai",
-      description: "Be going to nhấn mạnh ý định (intention), còn Hiện tại tiếp diễn nhấn mạnh lịch hẹn đã chốt giờ và địa điểm với bên khác.",
+      title: "Phân biệt với Present Continuous chỉ tương lai",
+      description:
+        "[[aux:Be going to]] nhấn ý định cá nhân; [[rule:Present Continuous]] nhấn lịch hẹn đã thu xếp cụ thể giờ, địa điểm hoặc với người khác.",
       examples: [
-        "He is meeting his brother at the station tonight."
-      ]
-    }
+        "I[[aux:'m going to]] [[verb:visit]] Da Nang this summer. (ý định)",
+        "He [[aux:is]] [[verb:meeting]] his brother at the station [[sig:tonight]]. (lịch hẹn)",
+      ],
+    },
   ]}
-  remember="Mẹo nhận diện: Thấy bằng chứng trực quan ở câu trước (Look at those clouds!, Watch out!, Because of the strike...) → ưu tiên chọn am/is/are + going to + V."
+  remember="Trong hệ 12 thì truyền thống, [[rule:Be going to]] là cấu trúc tương lai bổ sung quan trọng — không thay thế thì [[rule:Future Perfect Continuous]]."
 />
+
+### Dự đoán dựa trên bằng chứng hiện tại
+
+Look at those clouds! **It's going to rain**.
+
+*Nhìn những đám mây đen đằng kia kìa! Trời sắp mưa rồi.*
+
+<svg viewBox="0 0 420 144" width="100%" role="img" aria-label="Bằng chứng hiện tại là mây đen dẫn tới dự đoán trời sắp mưa bằng be going to" xmlns="http://www.w3.org/2000/svg" style={{ display: "block", width: "100%", maxWidth: "560px", height: "auto", margin: "1rem auto" }}>
+  <path d="M20 84 H400 M392 79 L400 84 L392 89" fill="none" stroke="currentColor" strokeOpacity={0.42} strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+  <path d="M132 42 V108" fill="none" stroke="#d97706" strokeDasharray="4 4" strokeOpacity={0.8} strokeWidth={1.5} />
+  <rect x={42} y={56} width={166} height={34} rx={8} fill="#d97706" fillOpacity={0.14} stroke="#d97706" strokeWidth={1.7} />
+  <text x={125} y={77} textAnchor="middle" fontSize={11.5} fontWeight="700" fill="currentColor">{"Mây đen kéo đến (hiện tại)"}</text>
+  <path d="M214 73 H282 M276 68 L282 73 L276 78" fill="none" stroke="#8b5cf6" strokeDasharray="5 3" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" />
+  <rect x={288} y={56} width={108} height={34} rx={8} fill="#8b5cf6" fillOpacity={0.14} stroke="#8b5cf6" strokeDasharray="4 3" strokeWidth={1.8} />
+  <text x={342} y={77} textAnchor="middle" fontSize={11.5} fontWeight="700" fill="#8b5cf6">{"It's going to rain"}</text>
+  <text x={125} y={28} textAnchor="middle" fontSize={11.5} fontWeight="700" fill="#d97706">{"Bằng chứng nhìn thấy"}</text>
+  <text x={342} y={28} textAnchor="middle" fontSize={11.5} fontWeight="700" fill="#8b5cf6">{"Dự đoán tương lai"}</text>
+  <text x={132} y={124} textAnchor="middle" fontSize={11.5} fontWeight="600" fill="#d97706">{"Hiện tại"}</text>
+  <text x={342} y={124} textAnchor="middle" fontSize={11} fill="currentColor" fillOpacity={0.75}>{"(có cơ sở, không 100%)"}</text>
+</svg>
+
+- **Khung cam viền liền (trái):** dấu hiệu nhìn thấy ngay ở **Hiện tại** (`Look at those clouds!`).
+- **Mũi tên nét đứt → khung tím viền nét đứt (phải):** kết quả dự đoán trong tương lai có cơ sở thực tế, nhưng không khẳng định tuyệt đối 100%.
+
+**Ghi nhớ:** Khi dự đoán dựa trên dấu hiệu thấy rõ trước mắt, `be going to + V1` tự nhiên hơn dự đoán cảm tính với `will`.
 
 ## Cấu trúc câu
 
 <StructureSplit
-  formula="S + am / is / are + going to + V + O"
+  formula="S + [[aux:am / is / are]] + [[aux:going to]] + [[verb:V1]] (+ O/C)"
   forms={[
     {
       label: "Khẳng định (+)",
       lines: [
-        "— I + am + going to + V nguyên thể",
-        "— He / She / It / N số ít + is + going to + V nguyên thể",
-        "— You / We / They / N số nhiều + are + going to + V nguyên thể"
+        "— I [[aux:am ('m) going to]] + [[verb:V1]]",
+        "— He / She / It / N số ít [[aux:is ('s) going to]] + [[verb:V1]]",
+        "— You / We / They / N số nhiều [[aux:are ('re) going to]] + [[verb:V1]]",
       ],
-      example: "He is going to get married next month."
+      example: "They [[aux:are going to]] [[verb:move]] next month.",
     },
     {
       label: "Phủ định (-)",
-      lines: ["S + am not / isn't / aren't + going to + V nguyên thể + O"],
-      example: "The meeting is not going to take place at 9 o'clock."
+      lines: ["S + [[aux:am not ('m not) / isn't / aren't]] + [[aux:going to]] + [[verb:V1]]"],
+      example: "They [[aux:aren't going to]] [[verb:move]] next month."
     },
     {
-      label: "Nghi vấn (?)",
-      lines: ["(Wh) + Am / Is / Are + S + going to + V nguyên thể + O?"],
-      example: "What are you going to do this weekend?"
-    },
-    {
-      label: "Lưu ý thành phần cấu tạo",
+      label: "Nghi vấn Yes/No, câu hỏi Wh & trả lời ngắn (?)",
       lines: [
-        "— Luôn có đủ 3 mảnh: to be (am/is/are) + going to + V nguyên thể",
-        "— Không nhầm với Hiện tại tiếp diễn của động từ «go» chỉ nơi chốn (is going to school)"
+        "— [[aux:Am / Is / Are]] + S + [[aux:going to]] + [[verb:V1]] ...?",
+        "— Yes, S + [[aux:am/is/are]]. / No, S + [[aux:'m not/isn't/aren't]].",
+        "— Wh + [[aux:am / is / are]] + S + [[aux:going to]] + [[verb:V1]] ...?",
       ],
-      example: "She is going to study abroad."
-    }
+      dialogue: [
+        {
+          speaker: "A",
+          text: "[[aux:Are]] they [[aux:going to]] [[verb:move]] next month?",
+          translation: "Tháng tới họ có định chuyển nhà không?",
+        },
+        {
+          speaker: "B",
+          text: "Yes, they [[aux:are]].",
+          translation: "Có, họ có định chuyển.",
+        },
+      ],
+    },
+    {
+      label: "Phân biệt với Present Continuous của động từ go",
+      lines: [
+        "— [[aux:be going to]] + [[verb:V1]]: cấu trúc tương lai",
+        "— [[aux:be]] [[verb:going]] + [[sig:to + địa điểm]]: HTTD của động từ go",
+      ],
+      examples: [
+        "She [[aux:is going to]] [[verb:study]] abroad. (dự định tương lai)",
+        "She [[aux:is]] [[verb:going]] to school [[sig:right now]]. (đang đi đến trường)",
+      ],
+    },
   ]}
   steps={[
     {
-      title: "Tìm bằng chứng hiện tại hoặc dấu hiệu kế hoạch sẵn",
-      description: "Đọc kỹ ngữ cảnh câu trước hoặc cụm chỉ nguyên nhân (Look at..., Because of...) để xác định sự việc đã có cơ sở chắc chắn chưa.",
-      example: "Because of the train strike → kết quả chắc chắn bị hủy."
+      title: "Xét xem ý định có trước hay bằng chứng hiện tại đã rõ chưa",
+      description:
+        "Đọc câu dẫn ([[sig:Look at...]], [[sig:Because of...]], [[sig:Why are you wearing...?]]) để tách [[aux:be going to]] khỏi quyết định tức thời [[aux:will]].",
+      example:
+        "[[sig:Look at those dark clouds!]] → It[[aux:'s going to]] [[verb:rain]].",
     },
     {
-      title: "Chia động từ to be khớp với chủ ngữ",
-      description: "Chọn am (cho I), is (cho chủ ngữ số ít như the meeting, it, he, she) hoặc are (cho you, we, they, danh từ số nhiều).",
-      example: "the meeting (số ít) → is not going to take place."
+      title: "Chia đủ to be (am / is / are) khớp chủ ngữ",
+      description:
+        "Không bao giờ bỏ sót [[aux:am / is / are]] trước [[aux:going to]].",
+      example:
+        "The meeting (số ít) → [[aux:isn't going to]] [[verb:take]] place.",
     },
     {
-      title: "Đặt động từ nguyên thể ngay sau «going to»",
-      description: "Chữ «to» ở đây là một phần của cụm bán trợ động từ «be going to», nên theo sau luôn là động từ nguyên mẫu không chia.",
-      example: "It's going to rain. (Không viết raining)"
-    }
+      title: "Đặt động từ nguyên thể V1 ngay sau going to",
+      description:
+        "Với tính từ cần thêm động từ như [[verb:be]] hoặc [[verb:get]] ([[verb:going to be late]], [[verb:going to get married]]).",
+      example: "It[[aux:'s going to]] [[verb:rain]]. (Không viết raining)",
+    },
   ]}
 />
 
 ## Ví dụ và giảng giải
 
 <ExplainedExamples
-  bannerText="Phân tích trực quan các câu mẫu để không bao giờ nhầm lẫn giữa Be going to và Will."
+  bannerText="Bốn tình huống mẫu phân tích rõ ranh giới giữa be going to và will."
   items={[
     {
       tag: "BẰNG CHỨNG TRỰC QUAN TRƯỚC MẮT",
-      sentence: "Look at those clouds! It's going to rain.",
-      translation: "Nhìn những đám mây đen đằng kia kìa! Trời sắp đổ mưa rồi.",
-      explanation: "Câu cảm thán «Look at those clouds!» cung cấp bằng chứng vật lý ngay ở hiện tại, nên dự đoán trời mưa dùng «It's going to rain» chứ không dùng «will rain»."
+      sentence:
+        "[[sig:Look at those clouds!]] It[[aux:'s going to]] [[verb:rain]].",
+      translation: "Nhìn những đám mây đen đằng kia kìa! Trời sắp mưa rồi.",
+      explanation:
+        "Cụm [[sig:Look at those clouds!]] nêu bằng chứng vật lý ở hiện tại, nên dự đoán trời mưa dùng [[aux:'s going to]] [[verb:rain]].",
     },
     {
-      tag: "NGUYÊN NHÂN THỰC TẾ DẪN ĐẾN HỆ QUẢ",
-      sentence: "Because of the train strike, the meeting is not going to take place at 9 o'clock.",
-      translation: "Do cuộc đình công ngành đường sắt, cuộc họp sẽ không diễn ra vào lúc 9 giờ như dự kiến.",
-      explanation: "Cụm «Because of the train strike» (vụ đình công tàu hỏa đang diễn ra) là nguyên nhân xác thực khiến cuộc họp chắc chắn bị hoãn → dùng «is not going to take»."
+      tag: "NGUYÊN NHÂN THỰC TẾ HIỆN TẠI",
+      sentence:
+        "[[sig:Because of the train strike]], the meeting [[aux:is not going to]] [[verb:take]] place at 9 o'clock.",
+      translation:
+        "Do cuộc đình công đường sắt, cuộc họp sẽ không diễn ra vào lúc 9 giờ.",
+      explanation:
+        "Nguyên nhân đang xảy ra ([[sig:the train strike]]) là cơ sở trực tiếp để dự đoán cuộc họp bị hoãn.",
     },
     {
-      tag: "KẾ HOẠCH LỚN ĐÃ CHUẨN BỊ TRƯỚC",
-      sentence: "He is going to get married next month.",
-      translation: "Anh ấy dự định kết hôn vào tháng tới.",
-      explanation: "Việc kết hôn vào tháng tới không thể là quyết định bộc phát ngay lúc nói mà đã được hai bên lên kế hoạch từ trước → dùng «is going to get married»."
+      tag: "KẾ HOẠCH DÀI HẠN ĐÃ ĐỊNH TRƯỚC",
+      sentence:
+        "We [[aux:are going to]] [[verb:buy]] a new house [[sig:next year]].",
+      translation: "Chúng tôi dự định mua một ngôi nhà mới vào năm tới.",
+      explanation:
+        "Cho thấy [[aux:be going to]] diễn tả kế hoạch đã định sẵn và dùng được cho cả mốc tương lai xa như [[sig:next year]].",
     },
     {
-      tag: "ĐỐI CHIẾU VỚI QUYẾT ĐỊNH TỨC THỜI",
-      sentence: "The phone is ringing. — OK, I will answer it.",
-      translation: "Chuông điện thoại đang reo kìa. — Ừ, để tôi nghe cho.",
-      explanation: "Trước khi chuông reo người nói chưa hề có kế hoạch nghe máy; quyết định phát sinh ngay khoảnh khắc nghe chuông nên bắt buộc dùng «will answer», không dùng «am going to»."
-    }
+      tag: "ĐỐI CHIẾU · QUYẾT ĐỊNH TỨC THỜI (WILL)",
+      dialogue: [
+        {
+          speaker: "A",
+          text: "The phone [[aux:is]] [[verb:ringing]].",
+          translation: "Chuông điện thoại đang reo kìa.",
+        },
+        {
+          speaker: "B",
+          text: "OK, I[[aux:'ll]] [[verb:answer]] it.",
+          translation: "Ừ, để tôi nghe cho.",
+        },
+      ],
+      explanation:
+        "B chưa định nghe máy từ trước mà quyết định ngay khoảnh khắc nghe chuông reo nên dùng [[aux:'ll]] [[verb:answer]], không dùng be going to.",
+    },
   ]}
+/>
+
+### Hội thoại đối chiếu cùng tình huống: `will` vs `be going to`
+
+<DialogueBlock
+  title="Tình huống 1 · Quyết định tức thời tại lúc nói (dùng will)"
+  turns={[
+    {
+      speaker: "A",
+      text: "There's no milk left in the fridge.",
+      translation: "Trong tủ lạnh hết sạch sữa rồi.",
+    },
+    {
+      speaker: "B",
+      text: "Really? I[[aux:'ll]] [[verb:go]] and buy some now.",
+      translation: "Thật á? Vậy để tôi đi mua ngay bây giờ.",
+    },
+  ]}
+  explanation="Vì sao: B vừa mới biết tin hết sữa nên quyết định ngay tại thời điểm nói → dùng [[aux:will]] + [[verb:V1]]."
+/>
+
+<DialogueBlock
+  title="Tình huống 2 · Ý định đã có sẵn trước khi nói (dùng be going to)"
+  turns={[
+    {
+      speaker: "A",
+      text: "Why are you putting your coat on?",
+      translation: "Sao bạn lại mặc áo khoác vào thế?",
+    },
+    {
+      speaker: "B",
+      text: "I[[aux:'m going to]] [[verb:buy]] some milk.",
+      translation: "Tôi định đi mua ít sữa.",
+    },
+  ]}
+  explanation="Vì sao: B đã quyết định đi mua sữa từ trước khi A hỏi (bằng chứng là đang mặc áo khoác) → dùng [[aux:be going to]] + [[verb:V1]]."
 />
 
 ## Đối chiếu và tự sửa
 
 <SubjectReference
   label="Bảng đối chiếu"
-  title="So sánh nhanh Will + V và Be going to + V"
+  title="So sánh nhanh Will · Be going to · Present Continuous (tương lai)"
   items={[
     {
-      subject: "Thời điểm ra quyết định",
-      note: "Quyết định ngay lúc đang nói → will + V · Đã quyết định từ trước lúc nói → be going to + V",
-      example: "I'll answer the phone vs He's going to get married."
+      subject: "[[aux:Will]] + [[verb:V1]]",
+      note: "Quyết định tức thời tại lúc nói, lời hứa, đề nghị hoặc dự đoán chủ quan ([[sig:I think, maybe]])",
+      example: "Really? I[[aux:'ll]] [[verb:buy]] some milk now.",
     },
     {
-      subject: "Căn cứ khi đưa ra dự đoán",
-      note: "Ý kiến chủ quan (I think, probably, I'm afraid) → will + V · Có dấu hiệu nhìn thấy ngay hiện tại → be going to + V",
-      example: "I think he'll win vs Look at the clouds! It's going to rain."
+      subject: "[[aux:Be going to]] + [[verb:V1]]",
+      note: "Ý định đã có trước lúc nói (gần hay xa đều được) hoặc dự đoán có dấu hiệu hiện tại",
+      example: "I[[aux:'m going to]] [[verb:buy]] some milk.",
     },
     {
-      subject: "Chia theo nhóm chủ ngữ",
-      note: "I am going to V · He/She/It is going to V · You/We/They are going to V",
-      example: "Are they going to move next week?"
+      subject: "Present Continuous ([[aux:am/is/are]] + [[verb:V-ing]])",
+      note: "Lịch hẹn, kế hoạch đã thu xếp cụ thể thời gian, địa điểm hoặc thống nhất với bên khác",
+      example:
+        "He [[aux:is]] [[verb:meeting]] his brother at the station [[sig:tonight]].",
     },
     {
-      subject: "Cấu trúc phủ định",
-      note: "Đặt «not» ngay sau am / is / are (am not / isn't / aren't going to + V)",
-      example: "She isn't going to attend the class."
-    }
+      subject: "Giao thoa tự nhiên giữa các dạng",
+      note: "Với kế hoạch cá nhân tương lai, nhiều ngữ cảnh cả [[aux:be going to]] và [[rule:Present Continuous]] đều tự nhiên",
+      example:
+        "I[[aux:'m going to]] [[verb:see]] / I[[aux:'m]] [[verb:seeing]] the dentist [[sig:tomorrow]].",
+    },
   ]}
 />
 
 <MistakeCorrection
   items={[
     {
-      wrong: "Next month, Tom and Mary are going to married.",
-      right: "Next month, Tom and Mary are going to get married.",
-      reason: "«married» là tính từ phân từ chứ không phải động từ nguyên thể; sau «going to» cần có động từ nguyên mẫu «get» («get married» = kết hôn)."
+      wrong: "Next month, Tom and Mary are going to [[err:married]].",
+      right: "Next month, Tom and Mary are going to [[ok:get married]].",
+      reason:
+        "Lỗi thiếu V1 sau [[aux:going to]]: married là tính từ nên cần động từ nguyên thể [[ok:get]] (get married = kết hôn).",
     },
     {
-      wrong: "He going to buy a new laptop tomorrow.",
-      right: "He is going to buy a new laptop tomorrow.",
-      reason: "Bỏ sót động từ to be «is» trước «going to». Cấu trúc đầy đủ luôn phải có am / is / are."
+      wrong: "He [[err:going to]] buy a new laptop tomorrow.",
+      right: "He [[ok:is]] going to buy a new laptop tomorrow.",
+      reason:
+        "Lỗi bỏ sót động từ to be: cấu trúc đầy đủ bắt buộc có [[ok:am / is / are]] đứng trước going to.",
     },
     {
-      wrong: "Look! That tree will fall down!",
-      right: "Look! That tree is going to fall down!",
-      reason: "Khi đang nhìn tận mắt cái cây nghiêng sắp đổ («Look!»), đây là sự việc sắp xảy ra có dấu hiệu trực tiếp trước mắt nên dùng «is going to fall»."
+      type: "context",
+      wrong: "Look! That tree [[em:will]] fall down!",
+      right: "Look! That tree [[ok:is going to]] fall down!",
+      reason: "Câu trái đúng ngữ pháp nhưng khi đang nhìn thấy bằng chứng trực tiếp trước mắt ([[sig:Look!]]), dùng [[ok:is going to]] tự nhiên và sát ngữ cảnh hơn."
     }
   ]}
 />
 
 <KeyTakeaways
   title="Điểm cốt lõi cần nắm vững"
-  subtitle="Ba quy tắc nhận diện nhanh cấu trúc Tương lai gần."
+  subtitle="Năm điểm giúp dùng Be going to chính xác."
   items={[
-    "Công thức luôn đủ 3 thành phần: am / is / are + going to + V nguyên thể.",
-    "Đã có kế hoạch/ý định từ trước lúc nói → chọn be going to.",
-    "Có bằng chứng, dấu hiệu hiện hữu ngay ở hiện tại dẫn tới kết quả tương lai → chọn be going to."
+    "Đủ 3 thành phần: [[aux:am / is / are]] + [[aux:going to]] + [[verb:V1]] (không bỏ quên to be).",
+    "Dùng cho [[rule:ý định có sẵn]] từ trước lúc nói — áp dụng được cho cả tương lai xa ([[sig:next year]]).",
+    "Dùng cho [[rule:dự đoán có bằng chứng]] thấy rõ ở hiện tại ([[sig:Look at those clouds!]]).",
+    "Ý định hay dự đoán với be going to [[rule:không đồng nghĩa chắc chắn 100%]] — vẫn có thể thay đổi.",
+    "Phân biệt với [[aux:will]] (quyết định lúc nói) và [[rule:Present Continuous]] (lịch hẹn đã thu xếp).",
   ]}
 />

@@ -23,6 +23,8 @@ import {
   SubjectReference,
   MistakeCorrection,
   KeyTakeaways,
+  DialogueBlock,
+  GrammarText,
 } from "@/components/grammar-sheet";
 
 export function getMDXComponents(components?: MDXComponents) {
@@ -54,6 +56,8 @@ export function getMDXComponents(components?: MDXComponents) {
     SubjectReference,
     MistakeCorrection,
     KeyTakeaways,
+    DialogueBlock,
+    GrammarText,
     ...components,
   } satisfies MDXComponents;
 }

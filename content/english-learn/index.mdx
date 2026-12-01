@@ -1,135 +1,269 @@
 ---
 title: "Hệ thống 12 Thì & Phối hợp thì"
-description: "Tổng quan trực quan toàn bộ 12 thì động từ và cấu trúc tương lai gần trong Tiếng Anh: công thức trung tâm, bản chất sử dụng và quy tắc phối hợp thì."
+description: "Tổng quan trực quan hệ thống 12 thì truyền thống, cấu trúc Be going to, quy ước ký hiệu V1–V2–V3 và 4 quy tắc phối hợp thì trọng tâm."
 ---
 
 <TheoryHero
   level="Tổng quan"
-  summary="Hệ thống thì trong Tiếng Anh xoay quanh 3 mốc thời gian (Hiện tại – Quá khứ – Tương lai) kết hợp với 4 tính chất của hành động (Đơn – Tiếp diễn – Hoàn thành – Hoàn thành tiếp diễn). Mỗi bài lý thuyết bên thanh mục lục được trình bày thống nhất từ Công thức chính, Chức năng, 3 bước phân tích, Ví dụ giảng giải đến Cặp đối chiếu lỗi thường gặp."
-  formula="3 Mốc thời gian × 4 Tính chất = 12 Thì"
-  subFormula="Kèm cấu trúc Tương lai gần: S + am / is / are + going to + V"
-  centerExample="He has worked here since he graduated in 2020."
+  summary="Hệ thống thì truyền thống kết hợp [[rule:3 mốc thời gian]] (Quá khứ – Hiện tại – Tương lai) với [[rule:4 tính chất]] (Đơn – Tiếp diễn – Hoàn thành – Hoàn thành tiếp diễn) tạo thành 12 thì."
+  formula="[[sig:3 Mốc thời gian]] × [[aux:4 Tính chất]] = [[verb:12 Thì]]"
+  subFormula="Kèm bài riêng cho [[rule:Be going to]] (cấu trúc tương lai bổ sung, không thay thế Future Perfect Continuous)"
+  centerExample="He [[aux:has]] [[verb:worked]] here [[sig:since]] he [[verb:graduated]] in 2020."
   centerNote="Ví dụ phối hợp thì kinh điển"
   highlights={[
-    "Nhóm Hiện tại (4 bài): Thói quen, đang diễn ra & kết quả lưu tới nay",
-    "Nhóm Quá khứ (4 bài): Đã chấm dứt, hành động cắt ngang & thứ tự trước – sau",
-    "Nhóm Tương lai (4 bài): Quyết định tức thời, kế hoạch sẵn & mốc hoàn tất"
+    "[[rule:Nhóm Hiện tại (4 bài)]]: Thói quen, quá trình đang diễn ra & nối quá khứ – hiện tại",
+    "[[rule:Nhóm Quá khứ (4 bài)]]: Sự kiện quá khứ, bối cảnh tại mốc & quan hệ trước – sau",
+    "[[rule:Nhóm Tương lai (4 bài)]]: Will, Be going to, quá trình & hoàn tất tính đến mốc tương lai",
+    "Ký hiệu chuẩn toàn bộ bài học: [[verb:V1]] (nguyên thể), [[verb:V2]] (PI), [[verb:V3]] (PII), [[verb:V-ing]]",
   ]}
 />
+
+## Ma trận 12 thì trong Tiếng Anh
+
+Bảng trực quan dưới đây ghép **3 mốc thời gian** (theo 3 cột) với **4 tính chất hành động** (theo 4 hàng) để tạo thành đủ 12 thì truyền thống:
+
+<svg viewBox="0 0 440 226" width="100%" role="img" aria-label="Ma trận 12 thì Tiếng Anh theo 3 mốc Quá khứ, Hiện tại, Tương lai và 4 tính chất Đơn, Tiếp diễn, Hoàn thành, Hoàn thành tiếp diễn" xmlns="http://www.w3.org/2000/svg" style={{ display: "block", width: "100%", maxWidth: "640px", height: "auto", margin: "1rem auto" }}>
+  <text x={152} y={20} textAnchor="middle" fontSize={12.5} fontWeight="700" fill="#d97706">{"Quá khứ"}</text>
+  <text x={266} y={20} textAnchor="middle" fontSize={12.5} fontWeight="700" fill="#16a34a">{"Hiện tại"}</text>
+  <text x={380} y={20} textAnchor="middle" fontSize={12.5} fontWeight="700" fill="#3b82f6">{"Tương lai"}</text>
+  <text x={4} y={56} fontSize={11.5} fontWeight="600" fill="currentColor">{"Đơn"}</text>
+  <text x={4} y={104} fontSize={11.5} fontWeight="600" fill="currentColor">{"Tiếp diễn"}</text>
+  <text x={4} y={152} fontSize={11.5} fontWeight="600" fill="currentColor">{"Hoàn thành"}</text>
+  <text x={4} y={194} fontSize={11} fontWeight="600" fill="currentColor">{"Hoàn thành"}</text>
+  <text x={4} y={208} fontSize={11} fontWeight="600" fill="currentColor">{"tiếp diễn"}</text>
+  <rect x={98} y={32} width={108} height={40} rx={6} fill="#d97706" fillOpacity={0.1} stroke="#d97706" strokeOpacity={0.55} strokeWidth={1.2} />
+  <text x={152} y={48} textAnchor="middle" fontSize={11} fontWeight="700" fill="currentColor">{"Past Simple"}</text>
+  <text x={152} y={63} textAnchor="middle" fontSize={10.5} fill="currentColor" fillOpacity={0.8}>{"V2 / did + V1"}</text>
+  <rect x={212} y={32} width={108} height={40} rx={6} fill="#16a34a" fillOpacity={0.1} stroke="#16a34a" strokeOpacity={0.55} strokeWidth={1.2} />
+  <text x={266} y={48} textAnchor="middle" fontSize={11} fontWeight="700" fill="currentColor">{"Present Simple"}</text>
+  <text x={266} y={63} textAnchor="middle" fontSize={10.5} fill="currentColor" fillOpacity={0.8}>{"V1 / V-s,es"}</text>
+  <rect x={326} y={32} width={108} height={40} rx={6} fill="#3b82f6" fillOpacity={0.1} stroke="#3b82f6" strokeOpacity={0.55} strokeWidth={1.2} />
+  <text x={380} y={48} textAnchor="middle" fontSize={11} fontWeight="700" fill="currentColor">{"Future Simple"}</text>
+  <text x={380} y={63} textAnchor="middle" fontSize={10.5} fill="currentColor" fillOpacity={0.8}>{"will + V1"}</text>
+  <rect x={98} y={80} width={108} height={40} rx={6} fill="#d97706" fillOpacity={0.1} stroke="#d97706" strokeOpacity={0.55} strokeWidth={1.2} />
+  <text x={152} y={96} textAnchor="middle" fontSize={11} fontWeight="700" fill="currentColor">{"Past Cont."}</text>
+  <text x={152} y={111} textAnchor="middle" fontSize={10.5} fill="currentColor" fillOpacity={0.8}>{"was/were + V-ing"}</text>
+  <rect x={212} y={80} width={108} height={40} rx={6} fill="#16a34a" fillOpacity={0.1} stroke="#16a34a" strokeOpacity={0.55} strokeWidth={1.2} />
+  <text x={266} y={96} textAnchor="middle" fontSize={11} fontWeight="700" fill="currentColor">{"Present Cont."}</text>
+  <text x={266} y={111} textAnchor="middle" fontSize={10.5} fill="currentColor" fillOpacity={0.8}>{"am/is/are + V-ing"}</text>
+  <rect x={326} y={80} width={108} height={40} rx={6} fill="#3b82f6" fillOpacity={0.1} stroke="#3b82f6" strokeOpacity={0.55} strokeWidth={1.2} />
+  <text x={380} y={96} textAnchor="middle" fontSize={11} fontWeight="700" fill="currentColor">{"Future Cont."}</text>
+  <text x={380} y={111} textAnchor="middle" fontSize={10.5} fill="currentColor" fillOpacity={0.8}>{"will be + V-ing"}</text>
+  <rect x={98} y={128} width={108} height={40} rx={6} fill="#d97706" fillOpacity={0.1} stroke="#d97706" strokeOpacity={0.55} strokeWidth={1.2} />
+  <text x={152} y={144} textAnchor="middle" fontSize={11} fontWeight="700" fill="currentColor">{"Past Perfect"}</text>
+  <text x={152} y={159} textAnchor="middle" fontSize={10.5} fill="currentColor" fillOpacity={0.8}>{"had + V3"}</text>
+  <rect x={212} y={128} width={108} height={40} rx={6} fill="#16a34a" fillOpacity={0.1} stroke="#16a34a" strokeOpacity={0.55} strokeWidth={1.2} />
+  <text x={266} y={144} textAnchor="middle" fontSize={11} fontWeight="700" fill="currentColor">{"Present Perfect"}</text>
+  <text x={266} y={159} textAnchor="middle" fontSize={10.5} fill="currentColor" fillOpacity={0.8}>{"have/has + V3"}</text>
+  <rect x={326} y={128} width={108} height={40} rx={6} fill="#3b82f6" fillOpacity={0.1} stroke="#3b82f6" strokeOpacity={0.55} strokeWidth={1.2} />
+  <text x={380} y={144} textAnchor="middle" fontSize={11} fontWeight="700" fill="currentColor">{"Future Perfect"}</text>
+  <text x={380} y={159} textAnchor="middle" fontSize={10.5} fill="currentColor" fillOpacity={0.8}>{"will have + V3"}</text>
+  <rect x={98} y={176} width={108} height={44} rx={6} fill="#d97706" fillOpacity={0.1} stroke="#d97706" strokeOpacity={0.55} strokeWidth={1.2} />
+  <text x={152} y={193} textAnchor="middle" fontSize={11} fontWeight="700" fill="currentColor">{"Past Perf. Cont."}</text>
+  <text x={152} y={208} textAnchor="middle" fontSize={10} fill="currentColor" fillOpacity={0.8}>{"had been + V-ing"}</text>
+  <rect x={212} y={176} width={108} height={44} rx={6} fill="#16a34a" fillOpacity={0.1} stroke="#16a34a" strokeOpacity={0.55} strokeWidth={1.2} />
+  <text x={266} y={193} textAnchor="middle" fontSize={11} fontWeight="700" fill="currentColor">{"Pres. Perf. Cont."}</text>
+  <text x={266} y={208} textAnchor="middle" fontSize={10} fill="currentColor" fillOpacity={0.8}>{"have/has been V-ing"}</text>
+  <rect x={326} y={176} width={108} height={44} rx={6} fill="#3b82f6" fillOpacity={0.05} stroke="#3b82f6" strokeDasharray="4 3" strokeOpacity={0.75} strokeWidth={1.3} />
+  <text x={380} y={192} textAnchor="middle" fontSize={10.5} fontWeight="700" fill="currentColor">{"Fut. Perf. Cont."}</text>
+  <text x={380} y={205} textAnchor="middle" fontSize={9.5} fill="currentColor" fillOpacity={0.8}>{"will have been V-ing"}</text>
+  <text x={380} y={216} textAnchor="middle" fontSize={8.5} fill="#3b82f6">{"(tham khảo)"}</text>
+</svg>
+
+- **3 cột màu (Cam · Xanh lá · Xanh dương):** đại diện cho 3 mốc thời gian **Quá khứ**, **Hiện tại** và **Tương lai**.
+- **4 hàng ngang:** thể hiện 4 tính chất (**Đơn**, **Tiếp diễn**, **Hoàn thành**, **Hoàn thành tiếp diễn**) giúp suy ra dạng động từ và trợ động từ tương ứng.
+- **Ô viền nét đứt góc dưới phải:** **Future Perfect Continuous** (`will have been + V-ing`), được giới thiệu dạng tham khảo vì ít gặp hơn trong giao tiếp hằng ngày.
+
+**Lưu ý phân loại:** Trong bộ 12 thì truyền thống, ô nét đứt là **Future Perfect Continuous** (`S + will + have + been + V-ing`, nhấn mạnh thời lượng/quá trình tính đến mốc tương lai). Danh mục bên dưới dành một bài riêng cho **Be going to** vì tính ứng dụng rất cao, nhưng cấu trúc này _không thay thế_ Future Perfect Continuous.
+
+**Ghi nhớ:** Nắm chắc 4 tính chất theo hàng dọc giúp bạn suy nhanh cấu trúc của cả 12 thì mà không cần học thuộc rời rạc từng công thức.
+
+## Quy ước ký hiệu công thức
+
+| Ký hiệu    | Ý nghĩa                                                   | Ví dụ minh họa                 |
+| ---------- | --------------------------------------------------------- | ------------------------------ |
+| `S`        | Chủ ngữ (Subject)                                         | `I`, `She`, `The students`     |
+| `V1`       | Động từ nguyên thể không `to`                             | `go`, `work`, `be`, `have`     |
+| `V2` (PI)  | Động từ quá khứ đơn (`V-ed` hoặc cột 2)                   | `worked`, `went`, `was/were`   |
+| `V3` (PII) | Quá khứ phân từ (`V-ed` hoặc cột 3)                       | `worked`, `gone`, `been`       |
+| `V-ing`    | Hiện tại phân từ (dạng tiếp diễn)                         | `working`, `going`, `studying` |
+| `O / C`    | Tân ngữ hoặc bổ ngữ (tùy động từ, không bắt buộc mọi câu) | `a book`, `tired`, `at home`   |
 
 ## Bản chất 4 tính chất của hành động
 
 <FunctionGrid
-  subtitle="Hiểu đúng 4 nhánh tính chất giúp bạn suy ra công thức của mọi thì mà không cần học thuộc lòng rời rạc."
+  subtitle="Hiểu rõ 4 tính chất (aspect) giúp suy ra công thức và cách dùng của mọi thì một cách hệ thống."
   items={[
     {
       title: "1. Nhánh Đơn (Simple)",
-      description: "Nói về sự việc tổng quát, thói quen lặp lại, sự kiện đã khép lại hoàn toàn ở quá khứ hoặc quyết định tại thời điểm nói.",
+      description:
+        "Diễn tả sự thật, thói quen, sự việc trong khung thời gian quá khứ/hiện tại hoặc dự đoán, quyết định ở tương lai.",
       examples: [
-        "HTĐ: S + V(s/es) — She goes to work by bus.",
-        "QKĐ: S + V-ed/PI — He went to Hanoi last year.",
-        "TLĐ: S + will + V — I will call you back."
-      ]
+        "HTĐ: She [[verb:goes]] to work by bus.",
+        "QKĐ: He [[verb:went]] to Hanoi [[sig:last year]].",
+        "TLĐ: I [[aux:will]] [[verb:call]] you back.",
+      ],
     },
     {
       title: "2. Nhánh Tiếp diễn (Continuous)",
-      description: "Luôn mang cấu trúc be + V-ing để nhấn mạnh hành động đang diễn ra ngay tại một thời điểm xác định (hiện tại, quá khứ hoặc tương lai).",
+      description:
+        "Dùng [[aux:be]] + [[verb:V-ing]] để nhìn hành động như một quá trình đang diễn ra quanh một mốc thời gian (nêu rõ hoặc hiểu ngầm).",
       examples: [
-        "HTTD: am/is/are + V-ing — Someone is singing now.",
-        "QKTD: was/were + V-ing — I was studying at 8 p.m.",
-        "TLTD: will be + V-ing — She will be flying at noon."
-      ]
+        "HTTD: Someone [[aux:is]] [[verb:singing]] [[sig:now]].",
+        "QKTD: I [[aux:was]] [[verb:studying]] [[sig:at 8 p.m.]].",
+        "TLTD: She [[aux:will be]] [[verb:flying]] [[sig:at noon]].",
+      ],
     },
     {
       title: "3. Nhánh Hoàn thành (Perfect)",
-      description: "Luôn mang cấu trúc have/has/had + V-ed/PII để nhấn mạnh hành động xảy ra trước một mốc thời gian và để lại kết quả tại mốc đó.",
+      description:
+        "Dùng [[aux:have/has/had]] + [[verb:V3]] để nối sự việc với một mốc thời gian: trải nghiệm, kết quả, hoàn tất hoặc trạng thái kéo dài.",
       examples: [
-        "HTHT: have/has + PII — I have lost my key.",
-        "QKHT: had + PII — The plane had taken off.",
-        "TLHT: will have + PII — We'll have paid by May."
-      ]
+        "HTHT: I [[aux:have]] [[verb:lost]] my key.",
+        "QKHT: The plane [[aux:had]] [[verb:taken off]].",
+        "TLHT: We[[aux:'ll have]] [[verb:finished]] [[sig:by May]].",
+      ],
     },
     {
       title: "4. Nhánh Hoàn thành tiếp diễn",
-      description: "Kết hợp have/has/had + been + V-ing để nhấn mạnh tính liên tục không ngắt quãng của quá trình kéo dài suốt một khoảng thời gian.",
+      description: "Kết hợp [[aux:have/has/had]] + [[aux:been]] + [[verb:V-ing]] để nhấn mạnh quá trình và thời lượng tính đến một mốc (có thể tiếp tục, lặp lại hoặc vừa dừng).",
       examples: [
-        "HTHTTD: have/has been + V-ing — Waiting for 2 hours.",
-        "QKHTTD: had been + V-ing — Living there for 3 years."
-      ]
-    }
+        "HTHTTD: I[[aux:'ve been]] [[verb:waiting]] [[sig:for 2 hours]].",
+        "QKHTTD: They [[aux:had been]] [[verb:living]] there [[sig:for 3 years]].",
+        "TLHTTD (tham khảo): [[sig:By June]], I[[aux:'ll have been]] [[verb:working]] here for 5 years.",
+      ],
+    },
   ]}
-  remember="Ký hiệu trong tài liệu: PI (cột 2 — Quá khứ đơn bất quy tắc, ví dụ went/saw) và PII (cột 3 — Quá khứ phân từ, ví dụ gone/seen)."
+  remember="Động từ bất quy tắc trong toàn bộ bài học được chuẩn hóa theo 3 dạng: [[verb:V1]] – [[verb:V2 (PI)]] – [[verb:V3 (PII)]], ví dụ: go – went – gone."
 />
 
 ## Bốn quy tắc phối hợp thì trọng tâm
 
 <ExplainedExamples
-  bannerText="Bốn cấu trúc phối hợp giữa hai mệnh đề xuất hiện dày đặc nhất trong ngữ pháp Tiếng Anh."
+  bannerText="Bốn mô hình phối hợp hai mệnh đề xuất hiện thường xuyên nhất trong Tiếng Anh."
   items={[
     {
       tag: "QUY TẮC 1 · VỚI SINCE",
-      sentence: "He has worked in this company since he graduated from Oxford.",
-      translation: "Anh ấy đã làm việc ở công ty này kể từ khi tốt nghiệp Đại học Oxford.",
-      explanation: "Mệnh đề chính chỉ hành động kéo dài tới nay chia Hiện tại hoàn thành (has worked); mệnh đề sau «since» chỉ mốc điểm khởi đầu ở quá khứ nên chia Quá khứ đơn (graduated)."
+      sentence:
+        "He [[aux:has]] [[verb:worked]] in this company [[sig:since]] he [[verb:graduated]] from Oxford.",
+      translation:
+        "Anh ấy đã làm việc ở công ty này kể từ khi tốt nghiệp Đại học Oxford.",
+      explanation:
+        "Mệnh đề chính diễn tả trạng thái kéo dài tới hiện tại ([[aux:has]] [[verb:worked]]); mệnh đề sau [[sig:since]] chỉ mốc khởi đầu ở quá khứ nên chia Past Simple ([[verb:graduated]]).",
     },
     {
-      tag: "QUY TẮC 2 · HÀNH ĐỘNG CẮT NGANG",
-      sentence: "While we were having the picnic, it started to rain.",
-      translation: "Trong lúc chúng tôi đang đi dã ngoại thì trời bắt đầu đổ mưa.",
-      explanation: "Hành động nền đang diễn ra kéo dài chia Quá khứ tiếp diễn (were having); hành động ngắn bất ngờ xen vào chia Quá khứ đơn (started)."
+      tag: "QUY TẮC 2 · BỐI CẢNH NỀN & SỰ KIỆN XEN VÀO",
+      sentence:
+        "[[sig:While]] we [[aux:were]] [[verb:having]] the picnic, it [[verb:started]] to rain.",
+      translation:
+        "Trong lúc chúng tôi đang đi dã ngoại thì trời bắt đầu đổ mưa.",
+      explanation:
+        "QKTD ([[aux:were]] [[verb:having]]) dựng bối cảnh đang diễn ra làm nền, còn QKĐ ([[verb:started]]) nhìn cơn mưa như sự kiện xen vào.",
     },
     {
       tag: "QUY TẮC 3 · TRƯỚC – SAU Ở QUÁ KHỨ",
-      sentence: "By the time Bill got there, the meeting had started.",
+      sentence:
+        "[[sig:By the time]] Bill [[verb:got]] there, the meeting [[aux:had]] [[verb:started]].",
       translation: "Vào lúc Bill tới nơi thì cuộc họp đã bắt đầu trước đó rồi.",
-      explanation: "Sự việc xảy ra trước trong quá khứ chia Quá khứ hoàn thành (had started); sự việc xảy ra sau chia Quá khứ đơn (got). Công thức nhanh: After + QKHT, QKĐ | Before / By the time + QKĐ, QKHT."
+      explanation:
+        "[[aux:had]] [[verb:started]] (QKHT) làm rõ cuộc họp xảy ra trước mốc quá khứ [[verb:got]]; nếu thứ tự đã hiển nhiên với before/after thì QKĐ vẫn dùng được.",
     },
     {
-      tag: "QUY TẮC 4 · TỪ NỐI THỜI GIAN Ở TƯƠNG LAI",
-      sentence: "I'll finish this report before you get back.",
+      tag: "QUY TẮC 4 · MỆNH ĐỀ THỜI GIAN TƯƠNG LAI",
+      sentence:
+        "I[[aux:'ll]] [[verb:finish]] this report [[sig:before]] you [[verb:get]] back.",
       translation: "Tôi sẽ hoàn thành bản báo cáo này trước khi bạn quay lại.",
-      explanation: "Sau các từ nối chỉ thời gian (when, until, before, after, as soon as, by the time), tuyệt đối KHÔNG dùng will mà phải lùi về Hiện tại đơn (get) hoặc Hiện tại hoàn thành."
-    }
+      explanation:
+        "Sau liên từ thời gian chỉ tương lai ([[sig:when, until, before, after, as soon as, by the time]]), thường dùng Present Simple ([[verb:get]]) hoặc Present Perfect thay vì will.",
+    },
   ]}
 />
 
 ## Danh mục 12 bài lý thuyết chi tiết
 
 <Cards>
-  <Card href="/english-learn/present-tenses/01-present-simple" title="1. Present Simple — Hiện tại đơn">
-    S + V(s/es) · Thói quen, chân lý, quy tắc thêm -s/-es và trạng từ tần suất.
+  <Card
+    href="/english-learn/present-tenses/01-present-simple"
+    title="1. Present Simple — Hiện tại đơn"
+  >
+    S + V1/V-s,es & to be · Thói quen, sự thật, lịch trình, quy tắc -s/-es và
+    trạng từ tần suất.
   </Card>
-  <Card href="/english-learn/present-tenses/02-present-continuous" title="2. Present Continuous — Hiện tại tiếp diễn">
-    S + am/is/are + V-ing · Đang diễn ra, phàn nàn với always và nhóm Stative Verbs.
+  <Card
+    href="/english-learn/present-tenses/02-present-continuous"
+    title="2. Present Continuous — Hiện tại tiếp diễn"
+  >
+    S + am/is/are + V-ing · Đang diễn ra, tạm thời, xu hướng, kế hoạch đã thu
+    xếp và nhóm Stative Verbs.
   </Card>
-  <Card href="/english-learn/present-tenses/03-present-perfect" title="3. Present Perfect — Hiện tại hoàn thành">
-    S + have/has + PII · Kinh nghiệm, kết quả lưu lại và phân biệt since / for.
+  <Card
+    href="/english-learn/present-tenses/03-present-perfect"
+    title="3. Present Perfect — Hiện tại hoàn thành"
+  >
+    S + have/has + V3 · Liên hệ quá khứ – hiện tại, trải nghiệm, kết quả,
+    since/for và thời gian mở/đóng.
   </Card>
-  <Card href="/english-learn/present-tenses/04-present-perfect-continuous" title="4. Present Perfect Continuous — HTHT tiếp diễn">
-    S + have/has + been + V-ing · Nhấn mạnh quá trình liên tục kéo dài tới hiện tại.
+  <Card
+    href="/english-learn/present-tenses/04-present-perfect-continuous"
+    title="4. Present Perfect Continuous — HTHT tiếp diễn"
+  >
+    S + have/has + been + V-ing · Nhấn mạnh quá trình, thời lượng và dấu hiệu
+    còn thấy ở hiện tại.
   </Card>
-  <Card href="/english-learn/past-tenses/01-past-simple" title="5. Past Simple — Quá khứ đơn">
-    S + V-ed/PI · Hành động đã khép lại, quy tắc thêm -ed và cấu trúc used to + V.
+  <Card
+    href="/english-learn/past-tenses/01-past-simple"
+    title="5. Past Simple — Quá khứ đơn"
+  >
+    S + V2 & was/were · Sự kiện, chuỗi hành động quá khứ, quy tắc -ed và đối
+    chiếu used to + V1.
   </Card>
-  <Card href="/english-learn/past-tenses/02-past-continuous" title="6. Past Continuous — Quá khứ tiếp diễn">
-    S + was/were + V-ing · Thời điểm xác định ở quá khứ, hành động song song & cắt ngang.
+  <Card
+    href="/english-learn/past-tenses/02-past-continuous"
+    title="6. Past Continuous — Quá khứ tiếp diễn"
+  >
+    S + was/were + V-ing · Quá trình tại mốc quá khứ, bối cảnh nền – xen vào và
+    hai hành động song song.
   </Card>
-  <Card href="/english-learn/past-tenses/03-past-perfect" title="7. Past Perfect — Quá khứ hoàn thành">
-    S + had + PII · Hành động hoàn tất trước một mốc hoặc hành động quá khứ khác.
+  <Card
+    href="/english-learn/past-tenses/03-past-perfect"
+    title="7. Past Perfect — Quá khứ hoàn thành"
+  >
+    S + had + V3 · Sự việc hoặc trạng thái xảy ra trước một mốc quá khứ với
+    before, after, by the time.
   </Card>
-  <Card href="/english-learn/past-tenses/04-past-perfect-continuous" title="8. Past Perfect Continuous — QKHT tiếp diễn">
-    S + had + been + V-ing · Quá trình diễn ra liên tục trước một mốc trong quá khứ.
+  <Card
+    href="/english-learn/past-tenses/04-past-perfect-continuous"
+    title="8. Past Perfect Continuous — QKHT tiếp diễn"
+  >
+    S + had + been + V-ing · Quá trình, thời lượng và nguyên nhân dẫn đến trạng
+    thái tại mốc quá khứ.
   </Card>
-  <Card href="/english-learn/future-tenses/01-future-simple" title="9. Future Simple — Tương lai đơn">
-    S + will/shall + V · 6 cách dùng cụ thể của will và cấu trúc đề nghị với Shall I/we.
+  <Card
+    href="/english-learn/future-tenses/01-future-simple"
+    title="9. Future Simple — Tương lai đơn"
+  >
+    S + will + V1 · Quyết định tức thời, dự đoán, lời hứa, đề nghị với Shall
+    I/we và mệnh đề thời gian.
   </Card>
-  <Card href="/english-learn/future-tenses/02-be-going-to" title="10. Near Future — Tương lai gần (Be going to)">
-    S + am/is/are + going to + V · Dự định có kế hoạch và dự đoán có bằng chứng hiện tại.
+  <Card
+    href="/english-learn/future-tenses/02-be-going-to"
+    title="10. Near Future — Cấu trúc Be going to"
+  >
+    S + am/is/are + going to + V1 · Ý định đã có sẵn, dự đoán có bằng chứng và
+    đối chiếu will / HTTD.
   </Card>
-  <Card href="/english-learn/future-tenses/03-future-continuous" title="11. Future Continuous — Tương lai tiếp diễn">
-    S + will + be + V-ing · Hành động sẽ đang diễn ra tại mốc giờ cụ thể ở tương lai.
+  <Card
+    href="/english-learn/future-tenses/03-future-continuous"
+    title="11. Future Continuous — Tương lai tiếp diễn"
+  >
+    S + will + be + V-ing · Quá trình đang diễn ra tại mốc tương lai và cách hỏi
+    kế hoạch lịch sự.
   </Card>
-  <Card href="/english-learn/future-tenses/04-future-perfect" title="12. Future Perfect — Tương lai hoàn thành">
-    S + will + have + PII · Hành động hoàn tất trước một thời điểm tương lai (by / before).
+  <Card
+    href="/english-learn/future-tenses/04-future-perfect"
+    title="12. Future Perfect — Tương lai hoàn thành"
+  >
+    S + will + have + V3 · Hoàn tất hoặc đạt thời lượng tính đến mốc tương lai
+    và đối chiếu at / by / until.
   </Card>
 </Cards>
